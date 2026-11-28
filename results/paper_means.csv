@@ -1,0 +1,757 @@
+dataset,method,multiplier,metric,mean,n_samples
+FordA,adaptive_importance,1,fidelity_spearman_res10,0.39792266739897003,30
+FordA,adaptive_importance,1,fidelity_spearman_res50,0.7037037037037036,30
+FordA,adaptive_importance,1,stability_res10,0.7347702116071572,30
+FordA,adaptive_importance,1,deletion_gap_seg10_10pct,0.2159793125860081,30
+FordA,adaptive_importance,1,insertion_gap_seg10_10pct,0.12648791281713376,30
+FordA,adaptive_importance,1,deletion_gap_seg10_20pct,0.21261838726896365,30
+FordA,adaptive_importance,1,insertion_gap_seg10_20pct,0.1600647567047013,30
+FordA,adaptive_importance,4,fidelity_spearman_res10,0.40861264913341916,30
+FordA,adaptive_importance,4,fidelity_spearman_res50,0.7232323232323232,30
+FordA,adaptive_importance,4,stability_res10,0.8420950336659885,30
+FordA,adaptive_importance,4,deletion_gap_seg10_10pct,0.21531262868034495,30
+FordA,adaptive_importance,4,insertion_gap_seg10_10pct,0.1326549915803803,30
+FordA,adaptive_importance,4,deletion_gap_seg10_20pct,0.21562078329458176,30
+FordA,adaptive_importance,4,insertion_gap_seg10_20pct,0.16896298651893932,30
+FordA,adaptive_importance,16,fidelity_spearman_res10,0.41127286827484594,30
+FordA,adaptive_importance,16,fidelity_spearman_res50,0.731986531986532,30
+FordA,adaptive_importance,16,stability_res10,0.9045151403505962,30
+FordA,adaptive_importance,16,deletion_gap_seg10_10pct,0.20566488482623854,30
+FordA,adaptive_importance,16,insertion_gap_seg10_10pct,0.13471116357379487,30
+FordA,adaptive_importance,16,deletion_gap_seg10_20pct,0.21842695706968757,30
+FordA,adaptive_importance,16,insertion_gap_seg10_20pct,0.17508088085386483,30
+FordA,adaptive_importance_x_concentration,1,fidelity_spearman_res10,0.38071504201765843,30
+FordA,adaptive_importance_x_concentration,1,fidelity_spearman_res50,0.6522558922558922,30
+FordA,adaptive_importance_x_concentration,1,stability_res10,0.6362540780965501,30
+FordA,adaptive_importance_x_concentration,1,deletion_gap_seg10_10pct,0.21166210341352842,30
+FordA,adaptive_importance_x_concentration,1,insertion_gap_seg10_10pct,0.1219167586829927,30
+FordA,adaptive_importance_x_concentration,1,deletion_gap_seg10_20pct,0.20693065837450472,30
+FordA,adaptive_importance_x_concentration,1,insertion_gap_seg10_20pct,0.1516910726825396,30
+FordA,adaptive_importance_x_concentration,4,fidelity_spearman_res10,0.40581952578528796,30
+FordA,adaptive_importance_x_concentration,4,fidelity_spearman_res50,0.7303703703703702,30
+FordA,adaptive_importance_x_concentration,4,stability_res10,0.817841105077397,30
+FordA,adaptive_importance_x_concentration,4,deletion_gap_seg10_10pct,0.21481197118291673,30
+FordA,adaptive_importance_x_concentration,4,insertion_gap_seg10_10pct,0.13285832520988247,30
+FordA,adaptive_importance_x_concentration,4,deletion_gap_seg10_20pct,0.21106767898258919,30
+FordA,adaptive_importance_x_concentration,4,insertion_gap_seg10_20pct,0.17039908402495912,30
+FordA,adaptive_importance_x_concentration,16,fidelity_spearman_res10,0.4151943430003801,30
+FordA,adaptive_importance_x_concentration,16,fidelity_spearman_res50,0.7334680134680134,30
+FordA,adaptive_importance_x_concentration,16,stability_res10,0.8930943341823249,30
+FordA,adaptive_importance_x_concentration,16,deletion_gap_seg10_10pct,0.21170124067722704,30
+FordA,adaptive_importance_x_concentration,16,insertion_gap_seg10_10pct,0.14445594946543372,30
+FordA,adaptive_importance_x_concentration,16,deletion_gap_seg10_20pct,0.22170079293278425,30
+FordA,adaptive_importance_x_concentration,16,insertion_gap_seg10_20pct,0.1775457533697287,30
+FordA,adaptive_probe_abs,1,fidelity_spearman_res10,0.39440043904538347,30
+FordA,adaptive_probe_abs,1,fidelity_spearman_res50,0.6237037037037036,30
+FordA,adaptive_probe_abs,1,stability_res10,0.4911085481175346,30
+FordA,adaptive_probe_abs,1,deletion_gap_seg10_10pct,0.19213726183392682,30
+FordA,adaptive_probe_abs,1,insertion_gap_seg10_10pct,0.0998834683663315,30
+FordA,adaptive_probe_abs,1,deletion_gap_seg10_20pct,0.1892340585231169,30
+FordA,adaptive_probe_abs,1,insertion_gap_seg10_20pct,0.14066735555728274,30
+FordA,adaptive_probe_abs,4,fidelity_spearman_res10,0.4344457041546698,30
+FordA,adaptive_probe_abs,4,fidelity_spearman_res50,0.6623569023569024,30
+FordA,adaptive_probe_abs,4,stability_res10,0.5937137242966452,30
+FordA,adaptive_probe_abs,4,deletion_gap_seg10_10pct,0.19865991182012593,30
+FordA,adaptive_probe_abs,4,insertion_gap_seg10_10pct,0.11804348122742439,30
+FordA,adaptive_probe_abs,4,deletion_gap_seg10_20pct,0.19539135195661095,30
+FordA,adaptive_probe_abs,4,insertion_gap_seg10_20pct,0.1622686296701431,30
+FordA,adaptive_probe_abs,16,fidelity_spearman_res10,0.4379161585803433,30
+FordA,adaptive_probe_abs,16,fidelity_spearman_res50,0.6614141414141413,30
+FordA,adaptive_probe_abs,16,stability_res10,0.6255888210763505,30
+FordA,adaptive_probe_abs,16,deletion_gap_seg10_10pct,0.20096682613400263,30
+FordA,adaptive_probe_abs,16,insertion_gap_seg10_10pct,0.11864161930150453,30
+FordA,adaptive_probe_abs,16,deletion_gap_seg10_20pct,0.19706936100479247,30
+FordA,adaptive_probe_abs,16,insertion_gap_seg10_20pct,0.15675869617197244,30
+FordA,dynamic_windowshap,1,fidelity_spearman_res10,0.39215905614478325,30
+FordA,dynamic_windowshap,1,fidelity_spearman_res50,0.5735870507123814,30
+FordA,dynamic_windowshap,1,stability_res10,0.6618018380407202,30
+FordA,dynamic_windowshap,1,deletion_gap_seg10_10pct,0.15350417706425407,30
+FordA,dynamic_windowshap,1,insertion_gap_seg10_10pct,0.11465581162936155,30
+FordA,dynamic_windowshap,1,deletion_gap_seg10_20pct,0.1727401324981151,30
+FordA,dynamic_windowshap,1,insertion_gap_seg10_20pct,0.14028374289886816,30
+FordA,dynamic_windowshap,4,fidelity_spearman_res10,0.4008940554426952,30
+FordA,dynamic_windowshap,4,fidelity_spearman_res50,0.5888116382029328,30
+FordA,dynamic_windowshap,4,stability_res10,0.680535925637412,30
+FordA,dynamic_windowshap,4,deletion_gap_seg10_10pct,0.1493958559355734,30
+FordA,dynamic_windowshap,4,insertion_gap_seg10_10pct,0.12659480567607612,30
+FordA,dynamic_windowshap,4,deletion_gap_seg10_20pct,0.1785945515183913,30
+FordA,dynamic_windowshap,4,insertion_gap_seg10_20pct,0.148422453738749,30
+FordA,dynamic_windowshap,16,fidelity_spearman_res10,0.40429070029741443,30
+FordA,dynamic_windowshap,16,fidelity_spearman_res50,0.5958121353033363,30
+FordA,dynamic_windowshap,16,stability_res10,0.6887540659848291,30
+FordA,dynamic_windowshap,16,deletion_gap_seg10_10pct,0.15466556996980213,30
+FordA,dynamic_windowshap,16,insertion_gap_seg10_10pct,0.12378221265971658,30
+FordA,dynamic_windowshap,16,deletion_gap_seg10_20pct,0.18011888255086445,30
+FordA,dynamic_windowshap,16,insertion_gap_seg10_20pct,0.14587398777819338,30
+FordA,focusing,1,fidelity_spearman_res10,0.2443958526468579,30
+FordA,focusing,1,fidelity_spearman_res50,0.5239057239057238,30
+FordA,focusing,1,stability_res10,0.8902947179027304,30
+FordA,focusing,1,deletion_gap_seg10_10pct,0.16008180585114232,30
+FordA,focusing,1,insertion_gap_seg10_10pct,0.048989843577146516,30
+FordA,focusing,1,deletion_gap_seg10_20pct,0.18812025624197362,30
+FordA,focusing,1,insertion_gap_seg10_20pct,0.08361919406387539,30
+FordA,focusing,4,fidelity_spearman_res10,0.248726484100486,30
+FordA,focusing,4,fidelity_spearman_res50,0.5313131313131313,30
+FordA,focusing,4,stability_res10,0.9211104457100916,30
+FordA,focusing,4,deletion_gap_seg10_10pct,0.16748121886232384,30
+FordA,focusing,4,insertion_gap_seg10_10pct,0.05422216918733383,30
+FordA,focusing,4,deletion_gap_seg10_20pct,0.17616902165825013,30
+FordA,focusing,4,insertion_gap_seg10_20pct,0.08490131497383115,30
+FordA,focusing,16,fidelity_spearman_res10,0.24733691047958356,30
+FordA,focusing,16,fidelity_spearman_res50,0.5206734006734006,30
+FordA,focusing,16,stability_res10,0.974472456601338,30
+FordA,focusing,16,deletion_gap_seg10_10pct,0.16520711284726225,30
+FordA,focusing,16,insertion_gap_seg10_10pct,0.05020911246538161,30
+FordA,focusing,16,deletion_gap_seg10_20pct,0.18204039991299698,30
+FordA,focusing,16,insertion_gap_seg10_20pct,0.08028524021307624,30
+FordA,partition_owen,1,fidelity_spearman_res10,0.6599382778809256,30
+FordA,partition_owen,1,fidelity_spearman_res50,0.635959595959596,30
+FordA,partition_owen,1,stability_res10,1.0,30
+FordA,partition_owen,1,deletion_gap_seg10_10pct,0.23034524617360147,30
+FordA,partition_owen,1,insertion_gap_seg10_10pct,0.1443521107236544,30
+FordA,partition_owen,1,deletion_gap_seg10_20pct,0.14815239430366392,30
+FordA,partition_owen,1,insertion_gap_seg10_20pct,0.15893763204415637,30
+FordA,partition_owen,4,fidelity_spearman_res10,0.7361024409763905,30
+FordA,partition_owen,4,fidelity_spearman_res50,0.6589898989898989,30
+FordA,partition_owen,4,stability_res10,1.0,30
+FordA,partition_owen,4,deletion_gap_seg10_10pct,0.23970522549352605,30
+FordA,partition_owen,4,insertion_gap_seg10_10pct,0.16604603330294287,30
+FordA,partition_owen,4,deletion_gap_seg10_20pct,0.13153653057718956,30
+FordA,partition_owen,4,insertion_gap_seg10_20pct,0.14762405852476754,30
+FordA,partition_owen,16,fidelity_spearman_res10,0.7992188875550219,30
+FordA,partition_owen,16,fidelity_spearman_res50,0.6892929292929292,30
+FordA,partition_owen,16,stability_res10,1.0,30
+FordA,partition_owen,16,deletion_gap_seg10_10pct,0.2339670580908811,30
+FordA,partition_owen,16,insertion_gap_seg10_10pct,0.15995952983697254,30
+FordA,partition_owen,16,deletion_gap_seg10_20pct,0.10767898207219934,30
+FordA,partition_owen,16,insertion_gap_seg10_20pct,0.15520541071891783,30
+FordA,uniform_block10,1,fidelity_spearman_res10,0.7917428304655195,30
+FordA,uniform_block10,1,fidelity_spearman_res50,0.6923905723905722,30
+FordA,uniform_block10,1,stability_res10,0.6828960917700413,30
+FordA,uniform_block10,1,deletion_gap_seg10_10pct,0.22018404959978596,30
+FordA,uniform_block10,1,insertion_gap_seg10_10pct,0.16525297661622362,30
+FordA,uniform_block10,1,deletion_gap_seg10_20pct,0.09297800683291621,30
+FordA,uniform_block10,1,insertion_gap_seg10_20pct,0.1682907336288028,30
+FordA,uniform_block10,4,fidelity_spearman_res10,0.8900541549953314,30
+FordA,uniform_block10,4,fidelity_spearman_res50,0.839191919191919,30
+FordA,uniform_block10,4,stability_res10,0.8186997465652927,30
+FordA,uniform_block10,4,deletion_gap_seg10_10pct,0.2308849691862987,30
+FordA,uniform_block10,4,insertion_gap_seg10_10pct,0.1716519991556803,30
+FordA,uniform_block10,4,deletion_gap_seg10_20pct,0.1032120949055954,30
+FordA,uniform_block10,4,insertion_gap_seg10_20pct,0.16678695248232944,30
+FordA,uniform_block10,16,fidelity_spearman_res10,0.9502435640923036,30
+FordA,uniform_block10,16,fidelity_spearman_res50,0.9221548821548821,30
+FordA,uniform_block10,16,stability_res10,0.917907429638522,30
+FordA,uniform_block10,16,deletion_gap_seg10_10pct,0.23494879493882764,30
+FordA,uniform_block10,16,insertion_gap_seg10_10pct,0.1742477577593591,30
+FordA,uniform_block10,16,deletion_gap_seg10_20pct,0.10292235013956892,30
+FordA,uniform_block10,16,insertion_gap_seg10_20pct,0.17570018238491478,30
+FordA,uniform_block25,1,fidelity_spearman_res10,0.30616973133205955,30
+FordA,uniform_block25,1,fidelity_spearman_res50,0.7667340067340066,30
+FordA,uniform_block25,1,stability_res10,0.9646431146359048,30
+FordA,uniform_block25,1,deletion_gap_seg10_10pct,0.13003300595165554,30
+FordA,uniform_block25,1,insertion_gap_seg10_10pct,0.08829186873303516,30
+FordA,uniform_block25,1,deletion_gap_seg10_20pct,0.19552026585798657,30
+FordA,uniform_block25,1,insertion_gap_seg10_20pct,0.12026592269539829,30
+FordA,uniform_block25,4,fidelity_spearman_res10,0.30537970268242304,30
+FordA,uniform_block25,4,fidelity_spearman_res50,0.7764309764309764,30
+FordA,uniform_block25,4,stability_res10,0.98356805255147,30
+FordA,uniform_block25,4,deletion_gap_seg10_10pct,0.13003679217298564,30
+FordA,uniform_block25,4,insertion_gap_seg10_10pct,0.08526218160986897,30
+FordA,uniform_block25,4,deletion_gap_seg10_20pct,0.2098122928100767,30
+FordA,uniform_block25,4,insertion_gap_seg10_20pct,0.11213823888036936,30
+FordA,uniform_block25,16,fidelity_spearman_res10,0.30831989038661073,30
+FordA,uniform_block25,16,fidelity_spearman_res50,0.7714478114478113,30
+FordA,uniform_block25,16,stability_res10,0.9934193169377019,30
+FordA,uniform_block25,16,deletion_gap_seg10_10pct,0.12994448843952944,30
+FordA,uniform_block25,16,insertion_gap_seg10_10pct,0.084319348881642,30
+FordA,uniform_block25,16,deletion_gap_seg10_20pct,0.2041424731159673,30
+FordA,uniform_block25,16,insertion_gap_seg10_20pct,0.11523565848668411,30
+FordA,uniform_block5,1,fidelity_spearman_res10,0.29920554888622114,30
+FordA,uniform_block5,1,fidelity_spearman_res50,0.3556902356902356,30
+FordA,uniform_block5,1,stability_res10,0.12252367613712149,30
+FordA,uniform_block5,1,deletion_gap_seg10_10pct,0.12307122090887282,30
+FordA,uniform_block5,1,insertion_gap_seg10_10pct,0.06595393502049975,30
+FordA,uniform_block5,1,deletion_gap_seg10_20pct,0.07549334779494071,30
+FordA,uniform_block5,1,insertion_gap_seg10_20pct,0.08469244374169242,30
+FordA,uniform_block5,4,fidelity_spearman_res10,0.42507136187808453,30
+FordA,uniform_block5,4,fidelity_spearman_res50,0.41454545454545444,30
+FordA,uniform_block5,4,stability_res10,0.25952034146992126,30
+FordA,uniform_block5,4,deletion_gap_seg10_10pct,0.1665845129311088,30
+FordA,uniform_block5,4,insertion_gap_seg10_10pct,0.10501460888319541,30
+FordA,uniform_block5,4,deletion_gap_seg10_20pct,0.09533959178445077,30
+FordA,uniform_block5,4,insertion_gap_seg10_20pct,0.12137654390599989,30
+FordA,uniform_block5,16,fidelity_spearman_res10,0.6387429638522075,30
+FordA,uniform_block5,16,fidelity_spearman_res50,0.5999999999999999,30
+FordA,uniform_block5,16,stability_res10,0.5351911431239161,30
+FordA,uniform_block5,16,deletion_gap_seg10_10pct,0.1903077311141462,30
+FordA,uniform_block5,16,insertion_gap_seg10_10pct,0.14537130097548165,30
+FordA,uniform_block5,16,deletion_gap_seg10_20pct,0.10391326418275257,30
+FordA,uniform_block5,16,insertion_gap_seg10_20pct,0.15243595408068758,30
+Wafer,adaptive_importance,1,fidelity_spearman_res4,0.7099141813775753,30
+Wafer,adaptive_importance,1,fidelity_spearman_res8,0.8015399610136452,30
+Wafer,adaptive_importance,1,stability_res4,0.8731996786444641,30
+Wafer,adaptive_importance,1,deletion_gap_seg4_10pct,0.2454204878873295,30
+Wafer,adaptive_importance,1,insertion_gap_seg4_10pct,0.13755810964438644,30
+Wafer,adaptive_importance,1,deletion_gap_seg4_20pct,0.2700567699140972,30
+Wafer,adaptive_importance,1,insertion_gap_seg4_20pct,0.19969927494724588,30
+Wafer,adaptive_importance,4,fidelity_spearman_res4,0.7089531281811803,30
+Wafer,adaptive_importance,4,fidelity_spearman_res8,0.8047758284600389,30
+Wafer,adaptive_importance,4,stability_res4,0.8953476482617588,30
+Wafer,adaptive_importance,4,deletion_gap_seg4_10pct,0.24598134880264597,30
+Wafer,adaptive_importance,4,insertion_gap_seg4_10pct,0.14075491925080613,30
+Wafer,adaptive_importance,4,deletion_gap_seg4_20pct,0.2695566301544507,30
+Wafer,adaptive_importance,4,insertion_gap_seg4_20pct,0.19582668145497636,30
+Wafer,adaptive_importance,16,fidelity_spearman_res4,0.7172157526241106,30
+Wafer,adaptive_importance,16,fidelity_spearman_res8,0.8116959064327485,30
+Wafer,adaptive_importance,16,stability_res4,0.9188321647677478,30
+Wafer,adaptive_importance,16,deletion_gap_seg4_10pct,0.24534283454219497,30
+Wafer,adaptive_importance,16,insertion_gap_seg4_10pct,0.14341759582360583,30
+Wafer,adaptive_importance,16,deletion_gap_seg4_20pct,0.27010571625497604,30
+Wafer,adaptive_importance,16,insertion_gap_seg4_20pct,0.19720939828289874,30
+Wafer,adaptive_importance_x_concentration,1,fidelity_spearman_res4,0.6759184452088929,30
+Wafer,adaptive_importance_x_concentration,1,fidelity_spearman_res8,0.7793957115009746,30
+Wafer,adaptive_importance_x_concentration,1,stability_res4,0.7528495958710685,30
+Wafer,adaptive_importance_x_concentration,1,deletion_gap_seg4_10pct,0.23898060793677964,30
+Wafer,adaptive_importance_x_concentration,1,insertion_gap_seg4_10pct,0.12876052889559,30
+Wafer,adaptive_importance_x_concentration,1,deletion_gap_seg4_20pct,0.26883060452010893,30
+Wafer,adaptive_importance_x_concentration,1,insertion_gap_seg4_20pct,0.18688195438848598,30
+Wafer,adaptive_importance_x_concentration,4,fidelity_spearman_res4,0.7138082716075254,30
+Wafer,adaptive_importance_x_concentration,4,fidelity_spearman_res8,0.8087329434697855,30
+Wafer,adaptive_importance_x_concentration,4,stability_res4,0.8482909728308503,30
+Wafer,adaptive_importance_x_concentration,4,deletion_gap_seg4_10pct,0.24759885076847338,30
+Wafer,adaptive_importance_x_concentration,4,insertion_gap_seg4_10pct,0.13399088730414704,30
+Wafer,adaptive_importance_x_concentration,4,deletion_gap_seg4_20pct,0.275792051355044,30
+Wafer,adaptive_importance_x_concentration,4,insertion_gap_seg4_20pct,0.1902218631572193,30
+Wafer,adaptive_importance_x_concentration,16,fidelity_spearman_res4,0.7277788221232222,30
+Wafer,adaptive_importance_x_concentration,16,fidelity_spearman_res8,0.8211890838206627,30
+Wafer,adaptive_importance_x_concentration,16,stability_res4,0.8826041970980623,30
+Wafer,adaptive_importance_x_concentration,16,deletion_gap_seg4_10pct,0.25191260257528886,30
+Wafer,adaptive_importance_x_concentration,16,insertion_gap_seg4_10pct,0.13587280876106683,30
+Wafer,adaptive_importance_x_concentration,16,deletion_gap_seg4_20pct,0.2763785022828314,30
+Wafer,adaptive_importance_x_concentration,16,insertion_gap_seg4_20pct,0.19682226677735642,30
+Wafer,adaptive_probe_abs,1,fidelity_spearman_res4,0.7511141669501203,30
+Wafer,adaptive_probe_abs,1,fidelity_spearman_res8,0.8024171539961014,30
+Wafer,adaptive_probe_abs,1,stability_res4,0.8151864835913917,30
+Wafer,adaptive_probe_abs,1,deletion_gap_seg4_10pct,0.25733826938602655,30
+Wafer,adaptive_probe_abs,1,insertion_gap_seg4_10pct,0.13538610686858493,30
+Wafer,adaptive_probe_abs,1,deletion_gap_seg4_20pct,0.2855987931291262,30
+Wafer,adaptive_probe_abs,1,insertion_gap_seg4_20pct,0.19325028889709048,30
+Wafer,adaptive_probe_abs,4,fidelity_spearman_res4,0.7815856358910099,30
+Wafer,adaptive_probe_abs,4,fidelity_spearman_res8,0.843391812865497,30
+Wafer,adaptive_probe_abs,4,stability_res4,0.895337910215211,30
+Wafer,adaptive_probe_abs,4,deletion_gap_seg4_10pct,0.2668714586231443,30
+Wafer,adaptive_probe_abs,4,insertion_gap_seg4_10pct,0.13901017134388285,30
+Wafer,adaptive_probe_abs,4,deletion_gap_seg4_20pct,0.2888353356056743,30
+Wafer,adaptive_probe_abs,4,insertion_gap_seg4_20pct,0.1961786877777841,30
+Wafer,adaptive_probe_abs,16,fidelity_spearman_res4,0.7909990911235475,30
+Wafer,adaptive_probe_abs,16,fidelity_spearman_res8,0.8510526315789473,30
+Wafer,adaptive_probe_abs,16,stability_res4,0.918817557697926,30
+Wafer,adaptive_probe_abs,16,deletion_gap_seg4_10pct,0.2657974710067113,30
+Wafer,adaptive_probe_abs,16,insertion_gap_seg4_10pct,0.1395644019047419,30
+Wafer,adaptive_probe_abs,16,deletion_gap_seg4_20pct,0.29536102993620766,30
+Wafer,adaptive_probe_abs,16,insertion_gap_seg4_20pct,0.1994460293816195,30
+Wafer,dynamic_windowshap,1,fidelity_spearman_res4,0.546877618873732,30
+Wafer,dynamic_windowshap,1,fidelity_spearman_res8,0.5831509286058775,30
+Wafer,dynamic_windowshap,1,stability_res4,0.6799136560854412,30
+Wafer,dynamic_windowshap,1,deletion_gap_seg4_10pct,0.2187381907469696,30
+Wafer,dynamic_windowshap,1,insertion_gap_seg4_10pct,0.12633163109421727,30
+Wafer,dynamic_windowshap,1,deletion_gap_seg4_20pct,0.23467345676488346,30
+Wafer,dynamic_windowshap,1,insertion_gap_seg4_20pct,0.19239422577536763,30
+Wafer,dynamic_windowshap,4,fidelity_spearman_res4,0.549354102703878,30
+Wafer,dynamic_windowshap,4,fidelity_spearman_res8,0.5861228675878004,30
+Wafer,dynamic_windowshap,4,stability_res4,0.6815919953651899,30
+Wafer,dynamic_windowshap,4,deletion_gap_seg4_10pct,0.21864140124784573,30
+Wafer,dynamic_windowshap,4,insertion_gap_seg4_10pct,0.12835521250963208,30
+Wafer,dynamic_windowshap,4,deletion_gap_seg4_20pct,0.23281101543042393,30
+Wafer,dynamic_windowshap,4,insertion_gap_seg4_20pct,0.19184261194119848,30
+Wafer,dynamic_windowshap,16,fidelity_spearman_res4,0.5471495300559738,30
+Wafer,dynamic_windowshap,16,fidelity_spearman_res8,0.5855412842988558,30
+Wafer,dynamic_windowshap,16,stability_res4,0.6805418963742695,30
+Wafer,dynamic_windowshap,16,deletion_gap_seg4_10pct,0.22244301330712102,30
+Wafer,dynamic_windowshap,16,insertion_gap_seg4_10pct,0.12459861607187321,30
+Wafer,dynamic_windowshap,16,deletion_gap_seg4_20pct,0.23228600331478647,30
+Wafer,dynamic_windowshap,16,insertion_gap_seg4_20pct,0.19195365473214118,30
+Wafer,focusing,1,fidelity_spearman_res4,0.6279456809632918,30
+Wafer,focusing,1,fidelity_spearman_res8,0.8749317738791423,30
+Wafer,focusing,1,stability_res4,0.9707179224828865,30
+Wafer,focusing,1,deletion_gap_seg4_10pct,0.22012818462939726,30
+Wafer,focusing,1,insertion_gap_seg4_10pct,0.1142312287042538,30
+Wafer,focusing,1,deletion_gap_seg4_20pct,0.26236114799976346,30
+Wafer,focusing,1,insertion_gap_seg4_20pct,0.17992910411622784,30
+Wafer,focusing,4,fidelity_spearman_res4,0.6292842963204444,30
+Wafer,focusing,4,fidelity_spearman_res8,0.8773684210526316,30
+Wafer,focusing,4,stability_res4,0.9863894370143,30
+Wafer,focusing,4,deletion_gap_seg4_10pct,0.22012275199716286,30
+Wafer,focusing,4,insertion_gap_seg4_10pct,0.11421916869779425,30
+Wafer,focusing,4,deletion_gap_seg4_20pct,0.2628833843602074,30
+Wafer,focusing,4,insertion_gap_seg4_20pct,0.1791113923821184,30
+Wafer,focusing,16,fidelity_spearman_res4,0.6279237763483567,30
+Wafer,focusing,16,fidelity_spearman_res8,0.8783625730994152,30
+Wafer,focusing,16,stability_res4,0.9965991863382786,30
+Wafer,focusing,16,deletion_gap_seg4_10pct,0.22012275199716286,30
+Wafer,focusing,16,insertion_gap_seg4_10pct,0.11421916869779425,30
+Wafer,focusing,16,deletion_gap_seg4_20pct,0.2633866005473666,30
+Wafer,focusing,16,insertion_gap_seg4_20pct,0.18145641378230515,30
+Wafer,partition_owen,1,fidelity_spearman_res4,0.7992048728890834,30
+Wafer,partition_owen,1,fidelity_spearman_res8,0.8385380116959064,30
+Wafer,partition_owen,1,stability_res4,1.0,30
+Wafer,partition_owen,1,deletion_gap_seg4_10pct,0.25293747906883557,30
+Wafer,partition_owen,1,insertion_gap_seg4_10pct,0.12925712317228313,30
+Wafer,partition_owen,1,deletion_gap_seg4_20pct,0.2762129733959834,30
+Wafer,partition_owen,1,insertion_gap_seg4_20pct,0.18237954601645467,30
+Wafer,partition_owen,4,fidelity_spearman_res4,0.8131305394463288,30
+Wafer,partition_owen,4,fidelity_spearman_res8,0.8577777777777779,30
+Wafer,partition_owen,4,stability_res4,1.0,30
+Wafer,partition_owen,4,deletion_gap_seg4_10pct,0.2549581835667292,30
+Wafer,partition_owen,4,insertion_gap_seg4_10pct,0.13702892040212947,30
+Wafer,partition_owen,4,deletion_gap_seg4_20pct,0.28378384411334984,30
+Wafer,partition_owen,4,insertion_gap_seg4_20pct,0.1948843861619631,30
+Wafer,partition_owen,16,fidelity_spearman_res4,0.8600138600138599,30
+Wafer,partition_owen,16,fidelity_spearman_res8,0.8775438596491227,30
+Wafer,partition_owen,16,stability_res4,1.0,30
+Wafer,partition_owen,16,deletion_gap_seg4_10pct,0.25789484431346255,30
+Wafer,partition_owen,16,insertion_gap_seg4_10pct,0.14115211938818292,30
+Wafer,partition_owen,16,deletion_gap_seg4_20pct,0.2953043381373087,30
+Wafer,partition_owen,16,insertion_gap_seg4_20pct,0.2089469733337561,30
+Wafer,uniform_block2,1,fidelity_spearman_res4,0.735281030017872,30
+Wafer,uniform_block2,1,fidelity_spearman_res8,0.7191423001949317,30
+Wafer,uniform_block2,1,stability_res4,0.8413320202793887,30
+Wafer,uniform_block2,1,deletion_gap_seg4_10pct,0.26089915682872133,30
+Wafer,uniform_block2,1,insertion_gap_seg4_10pct,0.12297467167178787,30
+Wafer,uniform_block2,1,deletion_gap_seg4_20pct,0.2715098592970106,30
+Wafer,uniform_block2,1,insertion_gap_seg4_20pct,0.15609555062320496,30
+Wafer,uniform_block2,4,fidelity_spearman_res4,0.7458511142721669,30
+Wafer,uniform_block2,4,fidelity_spearman_res8,0.7244054580896686,30
+Wafer,uniform_block2,4,stability_res4,0.8942383679225785,30
+Wafer,uniform_block2,4,deletion_gap_seg4_10pct,0.26835683170292113,30
+Wafer,uniform_block2,4,insertion_gap_seg4_10pct,0.11595975433786707,30
+Wafer,uniform_block2,4,deletion_gap_seg4_20pct,0.2676920640799734,30
+Wafer,uniform_block2,4,insertion_gap_seg4_20pct,0.15465290496746695,30
+Wafer,uniform_block2,16,fidelity_spearman_res4,0.7689146636515057,30
+Wafer,uniform_block2,16,fidelity_spearman_res8,0.7404873294346979,30
+Wafer,uniform_block2,16,stability_res4,0.936401989033568,30
+Wafer,uniform_block2,16,deletion_gap_seg4_10pct,0.26910262629389764,30
+Wafer,uniform_block2,16,insertion_gap_seg4_10pct,0.12163011191619763,30
+Wafer,uniform_block2,16,deletion_gap_seg4_20pct,0.2736918297078874,30
+Wafer,uniform_block2,16,insertion_gap_seg4_20pct,0.1568368029263284,30
+Wafer,uniform_block4,1,fidelity_spearman_res4,0.9581500528868949,30
+Wafer,uniform_block4,1,fidelity_spearman_res8,0.9592787524366472,30
+Wafer,uniform_block4,1,stability_res4,0.9352785984364932,30
+Wafer,uniform_block4,1,deletion_gap_seg4_10pct,0.26820824038651253,30
+Wafer,uniform_block4,1,insertion_gap_seg4_10pct,0.15074518033199835,30
+Wafer,uniform_block4,1,deletion_gap_seg4_20pct,0.2978812449508243,30
+Wafer,uniform_block4,1,insertion_gap_seg4_20pct,0.2085938800540235,30
+Wafer,uniform_block4,4,fidelity_spearman_res4,0.9726155305102674,30
+Wafer,uniform_block4,4,fidelity_spearman_res8,0.9742105263157895,30
+Wafer,uniform_block4,4,stability_res4,0.9578339473076315,30
+Wafer,uniform_block4,4,deletion_gap_seg4_10pct,0.27146053430106903,30
+Wafer,uniform_block4,4,insertion_gap_seg4_10pct,0.14766253017716932,30
+Wafer,uniform_block4,4,deletion_gap_seg4_20pct,0.29729485379325016,30
+Wafer,uniform_block4,4,insertion_gap_seg4_20pct,0.207268274989393,30
+Wafer,uniform_block4,16,fidelity_spearman_res4,0.9870080606922712,30
+Wafer,uniform_block4,16,fidelity_spearman_res8,0.9868810916179337,30
+Wafer,uniform_block4,16,stability_res4,0.979946748367801,30
+Wafer,uniform_block4,16,deletion_gap_seg4_10pct,0.2710312873125076,30
+Wafer,uniform_block4,16,insertion_gap_seg4_10pct,0.14809265012542402,30
+Wafer,uniform_block4,16,deletion_gap_seg4_20pct,0.29666230794456266,30
+Wafer,uniform_block4,16,insertion_gap_seg4_20pct,0.20906296951903236,30
+Wafer,uniform_block8,1,fidelity_spearman_res4,0.6795994697522741,30
+Wafer,uniform_block8,1,fidelity_spearman_res8,0.92270955165692,30
+Wafer,uniform_block8,1,stability_res4,0.9857115009746588,30
+Wafer,uniform_block8,1,deletion_gap_seg4_10pct,0.20630171149969098,30
+Wafer,uniform_block8,1,insertion_gap_seg4_10pct,0.15165765285491942,30
+Wafer,uniform_block8,1,deletion_gap_seg4_20pct,0.2581890367799335,30
+Wafer,uniform_block8,1,insertion_gap_seg4_20pct,0.20653340717156726,30
+Wafer,uniform_block8,4,fidelity_spearman_res4,0.6809577047830472,30
+Wafer,uniform_block8,4,fidelity_spearman_res8,0.9244249512670565,30
+Wafer,uniform_block8,4,stability_res4,0.9905068226120856,30
+Wafer,uniform_block8,4,deletion_gap_seg4_10pct,0.20575913505421742,30
+Wafer,uniform_block8,4,insertion_gap_seg4_10pct,0.15141374833054008,30
+Wafer,uniform_block8,4,deletion_gap_seg4_20pct,0.25682840744654334,30
+Wafer,uniform_block8,4,insertion_gap_seg4_20pct,0.20545956889788303,30
+Wafer,uniform_block8,16,fidelity_spearman_res4,0.680787316875961,30
+Wafer,uniform_block8,16,fidelity_spearman_res8,0.9245419103313839,30
+Wafer,uniform_block8,16,stability_res4,0.995653021442495,30
+Wafer,uniform_block8,16,deletion_gap_seg4_10pct,0.20809826039605667,30
+Wafer,uniform_block8,16,insertion_gap_seg4_10pct,0.14977109630902605,30
+Wafer,uniform_block8,16,deletion_gap_seg4_20pct,0.25668032616376874,30
+Wafer,uniform_block8,16,insertion_gap_seg4_20pct,0.20613637682464384,30
+ECG200,adaptive_importance,1,fidelity_spearman_res4,0.901713147522693,30
+ECG200,adaptive_importance,1,fidelity_spearman_res8,0.9905205905205907,30
+ECG200,adaptive_importance,1,stability_res4,0.9893926184248765,30
+ECG200,adaptive_importance,1,deletion_gap_seg4_10pct,0.017284339806064915,30
+ECG200,adaptive_importance,1,insertion_gap_seg4_10pct,0.012943204828641445,30
+ECG200,adaptive_importance,1,deletion_gap_seg4_20pct,0.020120681646383417,30
+ECG200,adaptive_importance,1,insertion_gap_seg4_20pct,0.023211639860851854,30
+ECG200,adaptive_importance,4,fidelity_spearman_res4,0.9022645919053613,30
+ECG200,adaptive_importance,4,fidelity_spearman_res8,0.9913752913752916,30
+ECG200,adaptive_importance,4,stability_res4,0.9949723917465854,30
+ECG200,adaptive_importance,4,deletion_gap_seg4_10pct,0.0172164035081449,30
+ECG200,adaptive_importance,4,insertion_gap_seg4_10pct,0.012958977495630545,30
+ECG200,adaptive_importance,4,deletion_gap_seg4_20pct,0.019930954091250844,30
+ECG200,adaptive_importance,4,insertion_gap_seg4_20pct,0.02335345672650465,30
+ECG200,adaptive_importance,16,fidelity_spearman_res4,0.9023903599224611,30
+ECG200,adaptive_importance,16,fidelity_spearman_res8,0.9923076923076924,30
+ECG200,adaptive_importance,16,stability_res4,0.9976944686622106,30
+ECG200,adaptive_importance,16,deletion_gap_seg4_10pct,0.01725958997073268,30
+ECG200,adaptive_importance,16,insertion_gap_seg4_10pct,0.012989669557039901,30
+ECG200,adaptive_importance,16,deletion_gap_seg4_20pct,0.01990979428713515,30
+ECG200,adaptive_importance,16,insertion_gap_seg4_20pct,0.023364811525162676,30
+ECG200,adaptive_importance_x_concentration,1,fidelity_spearman_res4,0.9172648465602254,30
+ECG200,adaptive_importance_x_concentration,1,fidelity_spearman_res8,0.988888888888889,30
+ECG200,adaptive_importance_x_concentration,1,stability_res4,0.986147437760341,30
+ECG200,adaptive_importance_x_concentration,1,deletion_gap_seg4_10pct,0.016275863147651108,30
+ECG200,adaptive_importance_x_concentration,1,insertion_gap_seg4_10pct,0.013668744465232687,30
+ECG200,adaptive_importance_x_concentration,1,deletion_gap_seg4_20pct,0.02018670176880222,30
+ECG200,adaptive_importance_x_concentration,1,insertion_gap_seg4_20pct,0.023414195980876636,30
+ECG200,adaptive_importance_x_concentration,4,fidelity_spearman_res4,0.9204574193019894,30
+ECG200,adaptive_importance_x_concentration,4,fidelity_spearman_res8,0.9909090909090911,30
+ECG200,adaptive_importance_x_concentration,4,stability_res4,0.9945316284025961,30
+ECG200,adaptive_importance_x_concentration,4,deletion_gap_seg4_10pct,0.016364253120910742,30
+ECG200,adaptive_importance_x_concentration,4,insertion_gap_seg4_10pct,0.01377426850505997,30
+ECG200,adaptive_importance_x_concentration,4,deletion_gap_seg4_20pct,0.019745512927571877,30
+ECG200,adaptive_importance_x_concentration,4,insertion_gap_seg4_20pct,0.023985665953821563,30
+ECG200,adaptive_importance_x_concentration,16,fidelity_spearman_res4,0.9203606746734512,30
+ECG200,adaptive_importance_x_concentration,16,fidelity_spearman_res8,0.9912198912198914,30
+ECG200,adaptive_importance_x_concentration,16,stability_res4,0.996401239949627,30
+ECG200,adaptive_importance_x_concentration,16,deletion_gap_seg4_10pct,0.016384161299922352,30
+ECG200,adaptive_importance_x_concentration,16,insertion_gap_seg4_10pct,0.013775481019789936,30
+ECG200,adaptive_importance_x_concentration,16,deletion_gap_seg4_20pct,0.020068081840872713,30
+ECG200,adaptive_importance_x_concentration,16,insertion_gap_seg4_20pct,0.023569897458785065,30
+ECG200,adaptive_probe_abs,1,fidelity_spearman_res4,0.927964802476562,30
+ECG200,adaptive_probe_abs,1,fidelity_spearman_res8,0.9894327894327897,30
+ECG200,adaptive_probe_abs,1,stability_res4,0.9828635086699602,30
+ECG200,adaptive_probe_abs,1,deletion_gap_seg4_10pct,0.01590256729266705,30
+ECG200,adaptive_probe_abs,1,insertion_gap_seg4_10pct,0.014082750825521802,30
+ECG200,adaptive_probe_abs,1,deletion_gap_seg4_20pct,0.020013624895363995,30
+ECG200,adaptive_probe_abs,1,insertion_gap_seg4_20pct,0.023315052336288777,30
+ECG200,adaptive_probe_abs,4,fidelity_spearman_res4,0.9311863986068875,30
+ECG200,adaptive_probe_abs,4,fidelity_spearman_res8,0.9919191919191921,30
+ECG200,adaptive_probe_abs,4,stability_res4,0.9912041073331396,30
+ECG200,adaptive_probe_abs,4,deletion_gap_seg4_10pct,0.01662865661395088,30
+ECG200,adaptive_probe_abs,4,insertion_gap_seg4_10pct,0.013579037107734176,30
+ECG200,adaptive_probe_abs,4,deletion_gap_seg4_20pct,0.019702417620768096,30
+ECG200,adaptive_probe_abs,4,insertion_gap_seg4_20pct,0.02382020506386951,30
+ECG200,adaptive_probe_abs,16,fidelity_spearman_res4,0.9315830515838944,30
+ECG200,adaptive_probe_abs,16,fidelity_spearman_res8,0.9923076923076924,30
+ECG200,adaptive_probe_abs,16,stability_res4,0.9925118667054151,30
+ECG200,adaptive_probe_abs,16,deletion_gap_seg4_10pct,0.01652175574563439,30
+ECG200,adaptive_probe_abs,16,insertion_gap_seg4_10pct,0.013704182947468387,30
+ECG200,adaptive_probe_abs,16,deletion_gap_seg4_20pct,0.01997164232242433,30
+ECG200,adaptive_probe_abs,16,insertion_gap_seg4_20pct,0.0234622066840529,30
+ECG200,dynamic_windowshap,1,fidelity_spearman_res4,0.7190746607012066,30
+ECG200,dynamic_windowshap,1,fidelity_spearman_res8,0.7714618332809208,30
+ECG200,dynamic_windowshap,1,stability_res4,0.9378191075080247,30
+ECG200,dynamic_windowshap,1,deletion_gap_seg4_10pct,0.013247845865165161,30
+ECG200,dynamic_windowshap,1,insertion_gap_seg4_10pct,0.00970219616622971,30
+ECG200,dynamic_windowshap,1,deletion_gap_seg4_20pct,0.018536326351265058,30
+ECG200,dynamic_windowshap,1,insertion_gap_seg4_20pct,0.017608683002698706,30
+ECG200,dynamic_windowshap,4,fidelity_spearman_res4,0.7191526945810248,30
+ECG200,dynamic_windowshap,4,fidelity_spearman_res8,0.7716231429292268,30
+ECG200,dynamic_windowshap,4,stability_res4,0.9377509840934478,30
+ECG200,dynamic_windowshap,4,deletion_gap_seg4_10pct,0.013247845865165161,30
+ECG200,dynamic_windowshap,4,insertion_gap_seg4_10pct,0.00970219616622971,30
+ECG200,dynamic_windowshap,4,deletion_gap_seg4_20pct,0.018529120273888054,30
+ECG200,dynamic_windowshap,4,insertion_gap_seg4_20pct,0.017609568566290822,30
+ECG200,dynamic_windowshap,16,fidelity_spearman_res4,0.7191237090737784,30
+ECG200,dynamic_windowshap,16,fidelity_spearman_res8,0.7710753985174015,30
+ECG200,dynamic_windowshap,16,stability_res4,0.9377703077649453,30
+ECG200,dynamic_windowshap,16,deletion_gap_seg4_10pct,0.013247845865165161,30
+ECG200,dynamic_windowshap,16,insertion_gap_seg4_10pct,0.00970219616622971,30
+ECG200,dynamic_windowshap,16,deletion_gap_seg4_20pct,0.018529120273888054,30
+ECG200,dynamic_windowshap,16,insertion_gap_seg4_20pct,0.017609568566290822,30
+ECG200,focusing,1,fidelity_spearman_res4,0.7354362648675903,30
+ECG200,focusing,1,fidelity_spearman_res8,0.8927738927738929,30
+ECG200,focusing,1,stability_res4,0.999475982532751,30
+ECG200,focusing,1,deletion_gap_seg4_10pct,0.016475803016995343,30
+ECG200,focusing,1,insertion_gap_seg4_10pct,0.009360192617815372,30
+ECG200,focusing,1,deletion_gap_seg4_20pct,0.019228870411299944,30
+ECG200,focusing,1,insertion_gap_seg4_20pct,0.01727948417990568,30
+ECG200,focusing,4,fidelity_spearman_res4,0.7355137281354297,30
+ECG200,focusing,4,fidelity_spearman_res8,0.8930846930846932,30
+ECG200,focusing,4,stability_res4,0.9998447355652595,30
+ECG200,focusing,4,deletion_gap_seg4_10pct,0.016650990132863277,30
+ECG200,focusing,4,insertion_gap_seg4_10pct,0.009197119856253237,30
+ECG200,focusing,4,deletion_gap_seg4_20pct,0.019224406561503756,30
+ECG200,focusing,4,insertion_gap_seg4_20pct,0.017281690379604656,30
+ECG200,focusing,16,fidelity_spearman_res4,0.7353684845082307,30
+ECG200,focusing,16,fidelity_spearman_res8,0.8930069930069932,30
+ECG200,focusing,16,stability_res4,1.0,30
+ECG200,focusing,16,deletion_gap_seg4_10pct,0.016388209459061377,30
+ECG200,focusing,16,insertion_gap_seg4_10pct,0.00944172899859644,30
+ECG200,focusing,16,deletion_gap_seg4_20pct,0.019231102336198038,30
+ECG200,focusing,16,insertion_gap_seg4_20pct,0.01727838108005619,30
+ECG200,partition_owen,1,fidelity_spearman_res4,0.9241159420289854,30
+ECG200,partition_owen,1,fidelity_spearman_res8,0.9403263403263404,30
+ECG200,partition_owen,1,stability_res4,1.0,30
+ECG200,partition_owen,1,deletion_gap_seg4_10pct,0.01868050168268378,30
+ECG200,partition_owen,1,insertion_gap_seg4_10pct,0.011184190648297447,30
+ECG200,partition_owen,1,deletion_gap_seg4_20pct,0.021090748875091426,30
+ECG200,partition_owen,1,insertion_gap_seg4_20pct,0.021107247021670106,30
+ECG200,partition_owen,4,fidelity_spearman_res4,0.95831884057971,30
+ECG200,partition_owen,4,fidelity_spearman_res8,0.9724941724941726,30
+ECG200,partition_owen,4,stability_res4,1.0,30
+ECG200,partition_owen,4,deletion_gap_seg4_10pct,0.018905916577205015,30
+ECG200,partition_owen,4,insertion_gap_seg4_10pct,0.010884776726985946,30
+ECG200,partition_owen,4,deletion_gap_seg4_20pct,0.01816576051836207,30
+ECG200,partition_owen,4,insertion_gap_seg4_20pct,0.024967000633478124,30
+ECG200,partition_owen,16,fidelity_spearman_res4,0.9789565217391303,30
+ECG200,partition_owen,16,fidelity_spearman_res8,0.9820512820512821,30
+ECG200,partition_owen,16,stability_res4,1.0,30
+ECG200,partition_owen,16,deletion_gap_seg4_10pct,0.016893583582714148,30
+ECG200,partition_owen,16,insertion_gap_seg4_10pct,0.012824970281993309,30
+ECG200,partition_owen,16,deletion_gap_seg4_20pct,0.022284779821832926,30
+ECG200,partition_owen,16,insertion_gap_seg4_20pct,0.021015324567755032,30
+ECG200,uniform_block2,1,fidelity_spearman_res4,0.98887922705314,30
+ECG200,uniform_block2,1,fidelity_spearman_res8,0.9873348873348875,30
+ECG200,uniform_block2,1,stability_res4,0.987903381642512,30
+ECG200,uniform_block2,1,deletion_gap_seg4_10pct,0.01606233140660652,30
+ECG200,uniform_block2,1,insertion_gap_seg4_10pct,0.014005749538126881,30
+ECG200,uniform_block2,1,deletion_gap_seg4_20pct,0.0192835378977987,30
+ECG200,uniform_block2,1,insertion_gap_seg4_20pct,0.02462165322568677,30
+ECG200,uniform_block2,4,fidelity_spearman_res4,0.9922028985507245,30
+ECG200,uniform_block2,4,fidelity_spearman_res8,0.9905982905982907,30
+ECG200,uniform_block2,4,stability_res4,0.9934299516908212,30
+ECG200,uniform_block2,4,deletion_gap_seg4_10pct,0.016114415906162676,30
+ECG200,uniform_block2,4,insertion_gap_seg4_10pct,0.013962555190341303,30
+ECG200,uniform_block2,4,deletion_gap_seg4_20pct,0.019702318807442935,30
+ECG200,uniform_block2,4,insertion_gap_seg4_20pct,0.02427768154690659,30
+ECG200,uniform_block2,16,fidelity_spearman_res4,0.9937971014492752,30
+ECG200,uniform_block2,16,fidelity_spearman_res8,0.9925407925407926,30
+ECG200,uniform_block2,16,stability_res4,0.9970434782608694,30
+ECG200,uniform_block2,16,deletion_gap_seg4_10pct,0.015984935908474808,30
+ECG200,uniform_block2,16,insertion_gap_seg4_10pct,0.014082409901958332,30
+ECG200,uniform_block2,16,deletion_gap_seg4_20pct,0.01968150578646192,30
+ECG200,uniform_block2,16,insertion_gap_seg4_20pct,0.02424449204570713,30
+ECG200,uniform_block4,1,fidelity_spearman_res4,0.9992753623188404,30
+ECG200,uniform_block4,1,fidelity_spearman_res8,0.9988344988344989,30
+ECG200,uniform_block4,1,stability_res4,0.9989661835748792,30
+ECG200,uniform_block4,1,deletion_gap_seg4_10pct,0.01690631882908439,30
+ECG200,uniform_block4,1,insertion_gap_seg4_10pct,0.01330952385130024,30
+ECG200,uniform_block4,1,deletion_gap_seg4_20pct,0.0197557880232731,30
+ECG200,uniform_block4,1,insertion_gap_seg4_20pct,0.024299053102731664,30
+ECG200,uniform_block4,4,fidelity_spearman_res4,0.9994492753623186,30
+ECG200,uniform_block4,4,fidelity_spearman_res8,0.9986013986013986,30
+ECG200,uniform_block4,4,stability_res4,0.9991400966183573,30
+ECG200,uniform_block4,4,deletion_gap_seg4_10pct,0.0171900852842049,30
+ECG200,uniform_block4,4,insertion_gap_seg4_10pct,0.013052809295347958,30
+ECG200,uniform_block4,4,deletion_gap_seg4_20pct,0.0197557880232731,30
+ECG200,uniform_block4,4,insertion_gap_seg4_20pct,0.024299053102731664,30
+ECG200,uniform_block4,16,fidelity_spearman_res4,0.9997487922705314,30
+ECG200,uniform_block4,16,fidelity_spearman_res8,0.9993006993006993,30
+ECG200,uniform_block4,16,stability_res4,0.9996135265700483,30
+ECG200,uniform_block4,16,deletion_gap_seg4_10pct,0.017048202056644646,30
+ECG200,uniform_block4,16,insertion_gap_seg4_10pct,0.0131811665733241,30
+ECG200,uniform_block4,16,deletion_gap_seg4_20pct,0.0197557880232731,30
+ECG200,uniform_block4,16,insertion_gap_seg4_20pct,0.024299053102731664,30
+ECG200,uniform_block8,1,fidelity_spearman_res4,0.8233293685363333,30
+ECG200,uniform_block8,1,fidelity_spearman_res8,0.9951825951825952,30
+ECG200,uniform_block8,1,stability_res4,0.9992229992229992,30
+ECG200,uniform_block8,1,deletion_gap_seg4_10pct,0.013521250259752031,30
+ECG200,uniform_block8,1,insertion_gap_seg4_10pct,0.011633228921952296,30
+ECG200,uniform_block8,1,deletion_gap_seg4_20pct,0.016667952481657217,30
+ECG200,uniform_block8,1,insertion_gap_seg4_20pct,0.021536120260134285,30
+ECG200,uniform_block8,4,fidelity_spearman_res4,0.8233099942571415,30
+ECG200,uniform_block8,4,fidelity_spearman_res8,0.9957264957264959,30
+ECG200,uniform_block8,4,stability_res4,0.9998445998445998,30
+ECG200,uniform_block8,4,deletion_gap_seg4_10pct,0.013521250259752031,30
+ECG200,uniform_block8,4,insertion_gap_seg4_10pct,0.011633228921952296,30
+ECG200,uniform_block8,4,deletion_gap_seg4_20pct,0.016667952481657217,30
+ECG200,uniform_block8,4,insertion_gap_seg4_20pct,0.021536120260134285,30
+ECG200,uniform_block8,16,fidelity_spearman_res4,0.8233099942571415,30
+ECG200,uniform_block8,16,fidelity_spearman_res8,0.9955710955710957,30
+ECG200,uniform_block8,16,stability_res4,1.0,30
+ECG200,uniform_block8,16,deletion_gap_seg4_10pct,0.013521250259752031,30
+ECG200,uniform_block8,16,insertion_gap_seg4_10pct,0.011633228921952296,30
+ECG200,uniform_block8,16,deletion_gap_seg4_20pct,0.016667952481657217,30
+ECG200,uniform_block8,16,insertion_gap_seg4_20pct,0.021536120260134285,30
+ECG200 tight,adaptive_importance,1,fidelity_spearman_res4,0.9008327714029944,30
+ECG200 tight,adaptive_importance,1,fidelity_spearman_res8,0.9895104895104897,30
+ECG200 tight,adaptive_importance,1,stability_res4,0.9857599535018889,30
+ECG200 tight,adaptive_importance,1,deletion_gap_seg4_10pct,0.016187082091346335,30
+ECG200 tight,adaptive_importance,1,insertion_gap_seg4_10pct,0.013740040315315087,30
+ECG200 tight,adaptive_importance,1,deletion_gap_seg4_20pct,0.019884245615038557,30
+ECG200 tight,adaptive_importance,1,insertion_gap_seg4_20pct,0.02339534703642126,30
+ECG200 tight,adaptive_importance,4,fidelity_spearman_res4,0.9021871962025307,30
+ECG200 tight,adaptive_importance,4,fidelity_spearman_res8,0.9911421911421914,30
+ECG200 tight,adaptive_importance,4,stability_res4,0.9938583745035358,30
+ECG200 tight,adaptive_importance,4,deletion_gap_seg4_10pct,0.016918396489280743,30
+ECG200 tight,adaptive_importance,4,insertion_gap_seg4_10pct,0.013124922399098637,30
+ECG200 tight,adaptive_importance,4,deletion_gap_seg4_20pct,0.01987041866199833,30
+ECG200 tight,adaptive_importance,4,insertion_gap_seg4_20pct,0.023422995706399233,30
+ECG200 tight,adaptive_importance,16,fidelity_spearman_res4,0.9026612448823684,30
+ECG200 tight,adaptive_importance,16,fidelity_spearman_res8,0.9919191919191921,30
+ECG200 tight,adaptive_importance,16,stability_res4,0.997190739126223,30
+ECG200 tight,adaptive_importance,16,deletion_gap_seg4_10pct,0.016883467070551335,30
+ECG200 tight,adaptive_importance,16,insertion_gap_seg4_10pct,0.01329827947645548,30
+ECG200 tight,adaptive_importance,16,deletion_gap_seg4_20pct,0.02005641140664612,30
+ECG200 tight,adaptive_importance,16,insertion_gap_seg4_20pct,0.02328513832762833,30
+ECG200 tight,adaptive_importance_x_concentration,1,fidelity_spearman_res4,0.9165199129204804,30
+ECG200 tight,adaptive_importance_x_concentration,1,fidelity_spearman_res8,0.9889665889665891,30
+ECG200 tight,adaptive_importance_x_concentration,1,stability_res4,0.9839339339339338,30
+ECG200 tight,adaptive_importance_x_concentration,1,deletion_gap_seg4_10pct,0.016275863147651108,30
+ECG200 tight,adaptive_importance_x_concentration,1,insertion_gap_seg4_10pct,0.013668744465232687,30
+ECG200 tight,adaptive_importance_x_concentration,1,deletion_gap_seg4_20pct,0.020144840971463202,30
+ECG200 tight,adaptive_importance_x_concentration,1,insertion_gap_seg4_20pct,0.02341673275869749,30
+ECG200 tight,adaptive_importance_x_concentration,4,fidelity_spearman_res4,0.9196060665708524,30
+ECG200 tight,adaptive_importance_x_concentration,4,fidelity_spearman_res8,0.9907536907536909,30
+ECG200 tight,adaptive_importance_x_concentration,4,stability_res4,0.9916400271238981,30
+ECG200 tight,adaptive_importance_x_concentration,4,deletion_gap_seg4_10pct,0.016740376021092088,30
+ECG200 tight,adaptive_importance_x_concentration,4,insertion_gap_seg4_10pct,0.01346565858564439,30
+ECG200 tight,adaptive_importance_x_concentration,4,deletion_gap_seg4_20pct,0.01968797383209064,30
+ECG200 tight,adaptive_importance_x_concentration,4,insertion_gap_seg4_20pct,0.02398864397158221,30
+ECG200 tight,adaptive_importance_x_concentration,16,fidelity_spearman_res4,0.9196350899594139,30
+ECG200 tight,adaptive_importance_x_concentration,16,fidelity_spearman_res8,0.9908313908313909,30
+ECG200 tight,adaptive_importance_x_concentration,16,stability_res4,0.9934757337983144,30
+ECG200 tight,adaptive_importance_x_concentration,16,deletion_gap_seg4_10pct,0.016760284200103694,30
+ECG200 tight,adaptive_importance_x_concentration,16,insertion_gap_seg4_10pct,0.01346687110037436,30
+ECG200 tight,adaptive_importance_x_concentration,16,deletion_gap_seg4_20pct,0.01999490227964184,30
+ECG200 tight,adaptive_importance_x_concentration,16,insertion_gap_seg4_20pct,0.02358532688683929,30
+ECG200 tight,adaptive_probe_abs,1,fidelity_spearman_res4,0.929270854961829,30
+ECG200 tight,adaptive_probe_abs,1,fidelity_spearman_res8,0.9890442890442892,30
+ECG200 tight,adaptive_probe_abs,1,stability_res4,0.969858568245665,30
+ECG200 tight,adaptive_probe_abs,1,deletion_gap_seg4_10pct,0.015908118932404406,30
+ECG200 tight,adaptive_probe_abs,1,insertion_gap_seg4_10pct,0.01407774392670637,30
+ECG200 tight,adaptive_probe_abs,1,deletion_gap_seg4_20pct,0.020021362582014614,30
+ECG200 tight,adaptive_probe_abs,1,insertion_gap_seg4_20pct,0.023258783740715803,30
+ECG200 tight,adaptive_probe_abs,4,fidelity_spearman_res4,0.9328407317548925,30
+ECG200 tight,adaptive_probe_abs,4,fidelity_spearman_res8,0.9924630924630926,30
+ECG200 tight,adaptive_probe_abs,4,stability_res4,0.976237527850431,30
+ECG200 tight,adaptive_probe_abs,4,deletion_gap_seg4_10pct,0.01662865661395088,30
+ECG200 tight,adaptive_probe_abs,4,insertion_gap_seg4_10pct,0.013579037107734176,30
+ECG200 tight,adaptive_probe_abs,4,deletion_gap_seg4_20pct,0.019808126810110228,30
+ECG200 tight,adaptive_probe_abs,4,insertion_gap_seg4_20pct,0.023771068671097313,30
+ECG200 tight,adaptive_probe_abs,16,fidelity_spearman_res4,0.93331478043473,30
+ECG200 tight,adaptive_probe_abs,16,fidelity_spearman_res8,0.9926961926961929,30
+ECG200 tight,adaptive_probe_abs,16,stability_res4,0.977690593819626,30
+ECG200 tight,adaptive_probe_abs,16,deletion_gap_seg4_10pct,0.01652175574563439,30
+ECG200 tight,adaptive_probe_abs,16,insertion_gap_seg4_10pct,0.013704182947468387,30
+ECG200 tight,adaptive_probe_abs,16,deletion_gap_seg4_20pct,0.01997729398103219,30
+ECG200 tight,adaptive_probe_abs,16,insertion_gap_seg4_20pct,0.02344463616609569,30
+ECG200 tight,dynamic_windowshap,1,fidelity_spearman_res4,0.7191786962134387,30
+ECG200 tight,dynamic_windowshap,1,fidelity_spearman_res8,0.7721666252201141,30
+ECG200 tight,dynamic_windowshap,1,stability_res4,0.9375848287572793,30
+ECG200 tight,dynamic_windowshap,1,deletion_gap_seg4_10pct,0.013269738537362847,30
+ECG200 tight,dynamic_windowshap,1,insertion_gap_seg4_10pct,0.009711083720645108,30
+ECG200 tight,dynamic_windowshap,1,deletion_gap_seg4_20pct,0.01853581450672608,30
+ECG200 tight,dynamic_windowshap,1,insertion_gap_seg4_20pct,0.017612527750639408,30
+ECG200 tight,dynamic_windowshap,4,fidelity_spearman_res4,0.7191133520354765,30
+ECG200 tight,dynamic_windowshap,4,fidelity_spearman_res8,0.7720154871856519,30
+ECG200 tight,dynamic_windowshap,4,stability_res4,0.937692024500262,30
+ECG200 tight,dynamic_windowshap,4,deletion_gap_seg4_10pct,0.013247845865165161,30
+ECG200 tight,dynamic_windowshap,4,insertion_gap_seg4_10pct,0.00970219616622971,30
+ECG200 tight,dynamic_windowshap,4,deletion_gap_seg4_20pct,0.018529120273888054,30
+ECG200 tight,dynamic_windowshap,4,insertion_gap_seg4_20pct,0.017609568566290822,30
+ECG200 tight,dynamic_windowshap,16,fidelity_spearman_res4,0.7191430327452759,30
+ECG200 tight,dynamic_windowshap,16,fidelity_spearman_res8,0.7710753985174015,30
+ECG200 tight,dynamic_windowshap,16,stability_res4,0.9377896314364429,30
+ECG200 tight,dynamic_windowshap,16,deletion_gap_seg4_10pct,0.013247845865165161,30
+ECG200 tight,dynamic_windowshap,16,insertion_gap_seg4_10pct,0.00970219616622971,30
+ECG200 tight,dynamic_windowshap,16,deletion_gap_seg4_20pct,0.018529120273888054,30
+ECG200 tight,dynamic_windowshap,16,insertion_gap_seg4_20pct,0.017609568566290822,30
+ECG200 tight,focusing,1,fidelity_spearman_res4,0.7354459477760701,30
+ECG200 tight,focusing,1,fidelity_spearman_res8,0.8926961926961928,30
+ECG200 tight,focusing,1,stability_res4,0.9990878214459001,30
+ECG200 tight,focusing,1,deletion_gap_seg4_10pct,0.01656339657492931,30
+ECG200 tight,focusing,1,insertion_gap_seg4_10pct,0.009278656237034305,30
+ECG200 tight,focusing,1,deletion_gap_seg4_20pct,0.01922663848640185,30
+ECG200 tight,focusing,1,insertion_gap_seg4_20pct,0.017280587279755167,30
+ECG200 tight,focusing,4,fidelity_spearman_res4,0.73546531359303,30
+ECG200 tight,focusing,4,fidelity_spearman_res8,0.8930846930846932,30
+ECG200 tight,focusing,4,stability_res4,0.9997865114022318,30
+ECG200 tight,focusing,4,deletion_gap_seg4_10pct,0.01656339657492931,30
+ECG200 tight,focusing,4,insertion_gap_seg4_10pct,0.009278656237034305,30
+ECG200 tight,focusing,4,deletion_gap_seg4_20pct,0.01922663848640185,30
+ECG200 tight,focusing,4,insertion_gap_seg4_20pct,0.017280587279755167,30
+ECG200 tight,focusing,16,fidelity_spearman_res4,0.7353684845082307,30
+ECG200 tight,focusing,16,fidelity_spearman_res8,0.8930069930069932,30
+ECG200 tight,focusing,16,stability_res4,1.0,30
+ECG200 tight,focusing,16,deletion_gap_seg4_10pct,0.016388209459061377,30
+ECG200 tight,focusing,16,insertion_gap_seg4_10pct,0.00944172899859644,30
+ECG200 tight,focusing,16,deletion_gap_seg4_20pct,0.019231102336198038,30
+ECG200 tight,focusing,16,insertion_gap_seg4_20pct,0.01727838108005619,30
+ECG200 tight,partition_owen,1,fidelity_spearman_res4,0.89393448292047,30
+ECG200 tight,partition_owen,1,fidelity_spearman_res8,0.9256410256410258,30
+ECG200 tight,partition_owen,1,stability_res4,1.0,30
+ECG200 tight,partition_owen,1,deletion_gap_seg4_10pct,0.017337144057576814,30
+ECG200 tight,partition_owen,1,insertion_gap_seg4_10pct,0.012191743915900565,30
+ECG200 tight,partition_owen,1,deletion_gap_seg4_20pct,0.021179794582227813,30
+ECG200 tight,partition_owen,1,insertion_gap_seg4_20pct,0.02081051374164716,30
+ECG200 tight,partition_owen,4,fidelity_spearman_res4,0.947159420289855,30
+ECG200 tight,partition_owen,4,fidelity_spearman_res8,0.9662004662004663,30
+ECG200 tight,partition_owen,4,stability_res4,1.0,30
+ECG200 tight,partition_owen,4,deletion_gap_seg4_10pct,0.018896074686199377,30
+ECG200 tight,partition_owen,4,insertion_gap_seg4_10pct,0.01104409744342166,30
+ECG200 tight,partition_owen,4,deletion_gap_seg4_20pct,0.019545645825564815,30
+ECG200 tight,partition_owen,4,insertion_gap_seg4_20pct,0.023629840727274587,30
+ECG200 tight,partition_owen,16,fidelity_spearman_res4,0.9789565217391303,30
+ECG200 tight,partition_owen,16,fidelity_spearman_res8,0.9820512820512821,30
+ECG200 tight,partition_owen,16,stability_res4,1.0,30
+ECG200 tight,partition_owen,16,deletion_gap_seg4_10pct,0.016893583582714148,30
+ECG200 tight,partition_owen,16,insertion_gap_seg4_10pct,0.012824970281993309,30
+ECG200 tight,partition_owen,16,deletion_gap_seg4_20pct,0.022284779821832926,30
+ECG200 tight,partition_owen,16,insertion_gap_seg4_20pct,0.021015324567755032,30
+ECG200 tight,uniform_block2,1,fidelity_spearman_res4,0.9835169082125603,30
+ECG200 tight,uniform_block2,1,fidelity_spearman_res8,0.9857031857031858,30
+ECG200 tight,uniform_block2,1,stability_res4,0.9791690821256037,30
+ECG200 tight,uniform_block2,1,deletion_gap_seg4_10pct,0.015949954646122075,30
+ECG200 tight,uniform_block2,1,insertion_gap_seg4_10pct,0.014057890972536433,30
+ECG200 tight,uniform_block2,1,deletion_gap_seg4_20pct,0.020131318405684447,30
+ECG200 tight,uniform_block2,1,insertion_gap_seg4_20pct,0.023755241656261968,30
+ECG200 tight,uniform_block2,4,fidelity_spearman_res4,0.9908405797101448,30
+ECG200 tight,uniform_block2,4,fidelity_spearman_res8,0.9914529914529916,30
+ECG200 tight,uniform_block2,4,stability_res4,0.9912173913043477,30
+ECG200 tight,uniform_block2,4,deletion_gap_seg4_10pct,0.01611937563866372,30
+ECG200 tight,uniform_block2,4,insertion_gap_seg4_10pct,0.014023725610847231,30
+ECG200 tight,uniform_block2,4,deletion_gap_seg4_20pct,0.019651237202601254,30
+ECG200 tight,uniform_block2,4,insertion_gap_seg4_20pct,0.02416982181991136,30
+ECG200 tight,uniform_block2,16,fidelity_spearman_res4,0.9935845410628018,30
+ECG200 tight,uniform_block2,16,fidelity_spearman_res8,0.9917637917637918,30
+ECG200 tight,uniform_block2,16,stability_res4,0.9965410628019323,30
+ECG200 tight,uniform_block2,16,deletion_gap_seg4_10pct,0.01642739596362738,30
+ECG200 tight,uniform_block2,16,insertion_gap_seg4_10pct,0.013714106887992848,30
+ECG200 tight,uniform_block2,16,deletion_gap_seg4_20pct,0.019793211865342275,30
+ECG200 tight,uniform_block2,16,insertion_gap_seg4_20pct,0.02405311237606733,30
+ECG200 tight,uniform_block4,1,fidelity_spearman_res4,0.998454106280193,30
+ECG200 tight,uniform_block4,1,fidelity_spearman_res8,0.9981351981351982,30
+ECG200 tight,uniform_block4,1,stability_res4,0.9976908212560385,30
+ECG200 tight,uniform_block4,1,deletion_gap_seg4_10pct,0.017048202056644646,30
+ECG200 tight,uniform_block4,1,insertion_gap_seg4_10pct,0.0131811665733241,30
+ECG200 tight,uniform_block4,1,deletion_gap_seg4_20pct,0.01965541876852507,30
+ECG200 tight,uniform_block4,1,insertion_gap_seg4_20pct,0.024337257403466393,30
+ECG200 tight,uniform_block4,4,fidelity_spearman_res4,0.9994106280193236,30
+ECG200 tight,uniform_block4,4,fidelity_spearman_res8,0.998912198912199,30
+ECG200 tight,uniform_block4,4,stability_res4,0.9990917874396135,30
+ECG200 tight,uniform_block4,4,deletion_gap_seg4_10pct,0.017048202056644646,30
+ECG200 tight,uniform_block4,4,insertion_gap_seg4_10pct,0.0131811665733241,30
+ECG200 tight,uniform_block4,4,deletion_gap_seg4_20pct,0.01946441231088501,30
+ECG200 tight,uniform_block4,4,insertion_gap_seg4_20pct,0.02464366654554999,30
+ECG200 tight,uniform_block4,16,fidelity_spearman_res4,0.9997874396135266,30
+ECG200 tight,uniform_block4,16,fidelity_spearman_res8,0.9995337995337995,30
+ECG200 tight,uniform_block4,16,stability_res4,0.9996521739130435,30
+ECG200 tight,uniform_block4,16,deletion_gap_seg4_10pct,0.01690631882908439,30
+ECG200 tight,uniform_block4,16,insertion_gap_seg4_10pct,0.01330952385130024,30
+ECG200 tight,uniform_block4,16,deletion_gap_seg4_20pct,0.0197557880232731,30
+ECG200 tight,uniform_block4,16,insertion_gap_seg4_20pct,0.024299053102731664,30
+ECG200 tight,uniform_block8,1,fidelity_spearman_res4,0.823368117094717,30
+ECG200 tight,uniform_block8,1,fidelity_spearman_res8,0.9954156954156955,30
+ECG200 tight,uniform_block8,1,stability_res4,0.9994560994560994,30
+ECG200 tight,uniform_block8,1,deletion_gap_seg4_10pct,0.013521250259752031,30
+ECG200 tight,uniform_block8,1,insertion_gap_seg4_10pct,0.011633228921952296,30
+ECG200 tight,uniform_block8,1,deletion_gap_seg4_20pct,0.016667952481657217,30
+ECG200 tight,uniform_block8,1,insertion_gap_seg4_20pct,0.021536120260134285,30
+ECG200 tight,uniform_block8,4,fidelity_spearman_res4,0.8233099942571415,30
+ECG200 tight,uniform_block8,4,fidelity_spearman_res8,0.9957264957264959,30
+ECG200 tight,uniform_block8,4,stability_res4,0.9998445998445998,30
+ECG200 tight,uniform_block8,4,deletion_gap_seg4_10pct,0.013521250259752031,30
+ECG200 tight,uniform_block8,4,insertion_gap_seg4_10pct,0.011633228921952296,30
+ECG200 tight,uniform_block8,4,deletion_gap_seg4_20pct,0.016667952481657217,30
+ECG200 tight,uniform_block8,4,insertion_gap_seg4_20pct,0.021536120260134285,30
+ECG200 tight,uniform_block8,16,fidelity_spearman_res4,0.8233099942571415,30
+ECG200 tight,uniform_block8,16,fidelity_spearman_res8,0.9955710955710957,30
+ECG200 tight,uniform_block8,16,stability_res4,1.0,30
+ECG200 tight,uniform_block8,16,deletion_gap_seg4_10pct,0.013521250259752031,30
+ECG200 tight,uniform_block8,16,insertion_gap_seg4_10pct,0.011633228921952296,30
+ECG200 tight,uniform_block8,16,deletion_gap_seg4_20pct,0.016667952481657217,30
+ECG200 tight,uniform_block8,16,insertion_gap_seg4_20pct,0.021536120260134285,30

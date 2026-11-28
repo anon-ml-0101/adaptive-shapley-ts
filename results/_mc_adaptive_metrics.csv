@@ -1,0 +1,8 @@
+metric,count
+deletion_gap_20pct,6
+fidelity_spearman_res20,4
+fidelity_spearman_res10,3
+insertion_gap_20pct,2
+stability_res10,2
+deletion_top_10pct,2
+insertion_gap_10pct,1

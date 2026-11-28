@@ -1,0 +1,147 @@
+% Needs \usepackage{booktabs}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{FordA (500 steps, $k=4$ of 20 blocks): mean over 30 samples (20 evaluation + 10 held-out) and 3 seeds, budgets $\times$1/$\times$4/$\times$16 equal for all methods. Best per column in bold, excluding $^\dagger$ (explains the reference's own game).}
+\label{tab:forda}
+\begin{tabular}{lccccccccc}
+\toprule
+Method & \multicolumn{3}{c}{Fidelity, 10-step} & \multicolumn{3}{c}{Fidelity, 50-step} & \multicolumn{3}{c}{Stability} \\
+& $\times$1 & $\times$4 & $\times$16 & $\times$1 & $\times$4 & $\times$16 & $\times$1 & $\times$4 & $\times$16 \\
+\midrule
+PartitionExplainer & \textbf{0.660} & \textbf{0.736} & \textbf{0.799} & 0.636 & 0.659 & 0.689 & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} \\
+Uniform 25-step blocks & 0.306 & 0.305 & 0.308 & \textbf{0.767} & \textbf{0.776} & \textbf{0.771} & 0.965 & 0.984 & 0.993 \\
+Uniform 10-step blocks$^\dagger$ & 0.792 & 0.890 & 0.950 & 0.692 & 0.839 & 0.922 & 0.683 & 0.819 & 0.918 \\
+Uniform 5-step blocks & 0.299 & 0.425 & 0.639 & 0.356 & 0.415 & 0.600 & 0.123 & 0.260 & 0.535 \\
+Focusing & 0.244 & 0.249 & 0.247 & 0.524 & 0.531 & 0.521 & 0.890 & 0.921 & 0.974 \\
+Dynamic WindowSHAP & 0.392 & 0.401 & 0.404 & 0.574 & 0.589 & 0.596 & 0.662 & 0.681 & 0.689 \\
+\midrule
+Adaptive, $|\phi|$ score & 0.398 & 0.409 & 0.411 & 0.704 & 0.723 & 0.732 & 0.735 & 0.842 & 0.905 \\
+Adaptive, $|\phi|\times$ concentration & 0.381 & 0.406 & 0.415 & 0.652 & 0.730 & 0.733 & 0.636 & 0.818 & 0.893 \\
+Adaptive, probe score & 0.394 & 0.434 & 0.438 & 0.624 & 0.662 & 0.661 & 0.491 & 0.594 & 0.626 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Wafer (152 steps, $k=8$ of 19 blocks, probe 2000): mean over 30 samples (20 evaluation + 10 held-out) and 3 seeds, budgets $\times$1/$\times$4/$\times$16 equal for all methods. Best per column in bold, excluding $^\dagger$ (explains the reference's own game).}
+\label{tab:wafer}
+\begin{tabular}{lccccccccc}
+\toprule
+Method & \multicolumn{3}{c}{Fidelity, 4-step} & \multicolumn{3}{c}{Fidelity, 8-step} & \multicolumn{3}{c}{Stability} \\
+& $\times$1 & $\times$4 & $\times$16 & $\times$1 & $\times$4 & $\times$16 & $\times$1 & $\times$4 & $\times$16 \\
+\midrule
+PartitionExplainer & \textbf{0.799} & \textbf{0.813} & \textbf{0.860} & 0.839 & 0.858 & 0.878 & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} \\
+Uniform 8-step blocks & 0.680 & 0.681 & 0.681 & \textbf{0.923} & \textbf{0.924} & \textbf{0.925} & 0.986 & 0.991 & 0.996 \\
+Uniform 4-step blocks$^\dagger$ & 0.958 & 0.973 & 0.987 & 0.959 & 0.974 & 0.987 & 0.935 & 0.958 & 0.980 \\
+Uniform 2-step blocks & 0.735 & 0.746 & 0.769 & 0.719 & 0.724 & 0.740 & 0.841 & 0.894 & 0.936 \\
+Focusing & 0.628 & 0.629 & 0.628 & 0.875 & 0.877 & 0.878 & 0.971 & 0.986 & 0.997 \\
+Dynamic WindowSHAP & 0.547 & 0.549 & 0.547 & 0.583 & 0.586 & 0.586 & 0.680 & 0.682 & 0.681 \\
+\midrule
+Adaptive, $|\phi|$ score & 0.710 & 0.709 & 0.717 & 0.802 & 0.805 & 0.812 & 0.873 & 0.895 & 0.919 \\
+Adaptive, $|\phi|\times$ concentration & 0.676 & 0.714 & 0.728 & 0.779 & 0.809 & 0.821 & 0.753 & 0.848 & 0.883 \\
+Adaptive, probe score & 0.751 & 0.782 & 0.791 & 0.802 & 0.843 & 0.851 & 0.815 & 0.895 & 0.919 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{ECG200 (96 steps, $k=6$ of 12 blocks): mean over 30 samples (20 evaluation + 10 held-out) and 3 seeds, budgets $\times$1/$\times$4/$\times$16 equal for all methods. Best per column in bold, excluding $^\dagger$ (explains the reference's own game).}
+\label{tab:ecg200}
+\begin{tabular}{lccccccccc}
+\toprule
+Method & \multicolumn{3}{c}{Fidelity, 4-step} & \multicolumn{3}{c}{Fidelity, 8-step} & \multicolumn{3}{c}{Stability} \\
+& $\times$1 & $\times$4 & $\times$16 & $\times$1 & $\times$4 & $\times$16 & $\times$1 & $\times$4 & $\times$16 \\
+\midrule
+PartitionExplainer & 0.924 & 0.958 & 0.979 & 0.940 & 0.972 & 0.982 & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} \\
+Uniform 8-step blocks & 0.823 & 0.823 & 0.823 & \textbf{0.995} & \textbf{0.996} & \textbf{0.996} & 0.999 & \textbf{1.000} & \textbf{1.000} \\
+Uniform 4-step blocks$^\dagger$ & 0.999 & 0.999 & 1.000 & 0.999 & 0.999 & 0.999 & 0.999 & 0.999 & 1.000 \\
+Uniform 2-step blocks & \textbf{0.989} & \textbf{0.992} & \textbf{0.994} & 0.987 & 0.991 & 0.993 & 0.988 & 0.993 & 0.997 \\
+Focusing & 0.735 & 0.736 & 0.735 & 0.893 & 0.893 & 0.893 & 0.999 & \textbf{1.000} & \textbf{1.000} \\
+Dynamic WindowSHAP & 0.719 & 0.719 & 0.719 & 0.771 & 0.772 & 0.771 & 0.938 & 0.938 & 0.938 \\
+\midrule
+Adaptive, $|\phi|$ score & 0.902 & 0.902 & 0.902 & 0.991 & 0.991 & 0.992 & 0.989 & 0.995 & 0.998 \\
+Adaptive, $|\phi|\times$ concentration & 0.917 & 0.920 & 0.920 & 0.989 & 0.991 & 0.991 & 0.986 & 0.995 & 0.996 \\
+Adaptive, probe score & 0.928 & 0.931 & 0.932 & 0.989 & 0.992 & 0.992 & 0.983 & 0.991 & 0.993 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{ECG200, tighter budget (coarse and probe passes of 100 coalitions): mean over 30 samples (20 evaluation + 10 held-out) and 3 seeds, budgets $\times$1/$\times$4/$\times$16 equal for all methods. Best per column in bold, excluding $^\dagger$ (explains the reference's own game).}
+\label{tab:ecg200tight}
+\begin{tabular}{lccccccccc}
+\toprule
+Method & \multicolumn{3}{c}{Fidelity, 4-step} & \multicolumn{3}{c}{Fidelity, 8-step} & \multicolumn{3}{c}{Stability} \\
+& $\times$1 & $\times$4 & $\times$16 & $\times$1 & $\times$4 & $\times$16 & $\times$1 & $\times$4 & $\times$16 \\
+\midrule
+PartitionExplainer & 0.894 & 0.947 & 0.979 & 0.926 & 0.966 & 0.982 & \textbf{1.000} & \textbf{1.000} & \textbf{1.000} \\
+Uniform 8-step blocks & 0.823 & 0.823 & 0.823 & \textbf{0.995} & \textbf{0.996} & \textbf{0.996} & 0.999 & \textbf{1.000} & \textbf{1.000} \\
+Uniform 4-step blocks$^\dagger$ & 0.998 & 0.999 & 1.000 & 0.998 & 0.999 & 1.000 & 0.998 & 0.999 & 1.000 \\
+Uniform 2-step blocks & \textbf{0.984} & \textbf{0.991} & \textbf{0.994} & 0.986 & 0.991 & 0.992 & 0.979 & 0.991 & 0.997 \\
+Focusing & 0.735 & 0.735 & 0.735 & 0.893 & 0.893 & 0.893 & 0.999 & \textbf{1.000} & \textbf{1.000} \\
+Dynamic WindowSHAP & 0.719 & 0.719 & 0.719 & 0.772 & 0.772 & 0.771 & 0.938 & 0.938 & 0.938 \\
+\midrule
+Adaptive, $|\phi|$ score & 0.901 & 0.902 & 0.903 & 0.990 & 0.991 & 0.992 & 0.986 & 0.994 & 0.997 \\
+Adaptive, $|\phi|\times$ concentration & 0.917 & 0.920 & 0.920 & 0.989 & 0.991 & 0.991 & 0.984 & 0.992 & 0.993 \\
+Adaptive, probe score & 0.929 & 0.933 & 0.933 & 0.989 & 0.992 & 0.993 & 0.970 & 0.976 & 0.978 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Deletion and insertion faithfulness at budget $\times$4 (mean over 30 samples and 3 seeds; gap to a shape-matched random set; segments of the dataset's fine resolution, $p$ = fraction of segments removed or kept; larger is better). Best per column and dataset in bold, excluding $^\dagger$.}
+\label{tab:faithfulness}
+\begin{tabular}{lcccc}
+\toprule
+Method & Del. 10\% & Ins. 10\% & Del. 20\% & Ins. 20\% \\
+\midrule
+\multicolumn{5}{l}{\emph{FordA}} \\
+PartitionExplainer & \textbf{0.240} & \textbf{0.166} & 0.132 & 0.148 \\
+Uniform 25-step blocks & 0.130 & 0.085 & 0.210 & 0.112 \\
+Uniform 10-step blocks$^\dagger$ & 0.231 & 0.172 & 0.103 & 0.167 \\
+Uniform 5-step blocks & 0.167 & 0.105 & 0.095 & 0.121 \\
+Focusing & 0.167 & 0.054 & 0.176 & 0.085 \\
+Dynamic WindowSHAP & 0.149 & 0.127 & 0.179 & 0.148 \\
+Adaptive, $|\phi|$ score & 0.215 & 0.133 & \textbf{0.216} & 0.169 \\
+Adaptive, $|\phi|\times$ concentration & 0.215 & 0.133 & 0.211 & \textbf{0.170} \\
+Adaptive, probe score & 0.199 & 0.118 & 0.195 & 0.162 \\
+\midrule
+\multicolumn{5}{l}{\emph{Wafer}} \\
+PartitionExplainer & 0.255 & 0.137 & 0.284 & 0.195 \\
+Uniform 8-step blocks & 0.206 & \textbf{0.151} & 0.257 & \textbf{0.205} \\
+Uniform 4-step blocks$^\dagger$ & 0.271 & 0.148 & 0.297 & 0.207 \\
+Uniform 2-step blocks & \textbf{0.268} & 0.116 & 0.268 & 0.155 \\
+Focusing & 0.220 & 0.114 & 0.263 & 0.179 \\
+Dynamic WindowSHAP & 0.219 & 0.128 & 0.233 & 0.192 \\
+Adaptive, $|\phi|$ score & 0.246 & 0.141 & 0.270 & 0.196 \\
+Adaptive, $|\phi|\times$ concentration & 0.248 & 0.134 & 0.276 & 0.190 \\
+Adaptive, probe score & 0.267 & 0.139 & \textbf{0.289} & 0.196 \\
+\midrule
+\multicolumn{5}{l}{\emph{ECG200}} \\
+PartitionExplainer & \textbf{0.019} & 0.011 & 0.018 & \textbf{0.025} \\
+Uniform 8-step blocks & 0.014 & 0.012 & 0.017 & 0.022 \\
+Uniform 4-step blocks$^\dagger$ & 0.017 & 0.013 & 0.020 & 0.024 \\
+Uniform 2-step blocks & 0.016 & \textbf{0.014} & \textbf{0.020} & 0.024 \\
+Focusing & 0.017 & 0.009 & 0.019 & 0.017 \\
+Dynamic WindowSHAP & 0.013 & 0.010 & 0.019 & 0.018 \\
+Adaptive, $|\phi|$ score & 0.017 & 0.013 & \textbf{0.020} & 0.023 \\
+Adaptive, $|\phi|\times$ concentration & 0.016 & \textbf{0.014} & \textbf{0.020} & 0.024 \\
+Adaptive, probe score & 0.017 & \textbf{0.014} & \textbf{0.020} & 0.024 \\
+\bottomrule
+\end{tabular}
+\end{table}
